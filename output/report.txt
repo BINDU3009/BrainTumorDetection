@@ -1,0 +1,10 @@
+BRAIN TUMOR DETECTION REPORT
+============================
+
+Tumor Area: 0
+Tumor Perimeter: 0
+Tumor Width: 0
+Tumor Height: 0
+Center X: 0
+Center Y: 0
+Tumor Percentage: 0.00%
